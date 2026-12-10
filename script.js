@@ -10,7 +10,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 /* stagger indices */
 document.querySelectorAll('.hero > div:first-child > *').forEach((el, i) => el.style.setProperty('--i', i));
-document.querySelectorAll('.chips, .certs, .grid').forEach(list =>
+document.querySelectorAll('.chips, .certs, .grid, .coverage').forEach(list =>
   [...list.children].forEach((el, i) => el.style.setProperty('--i', i)));
 
 /* decrypt text effect */
