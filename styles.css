@@ -167,3 +167,9 @@ footer::before{content:"— END OF REPORT —";display:block;font-family:var(--m
 .sev.info{color:#60a5fa}
 .sev.medium{color:#fbbf24}
 .sev.high{color:#f87171}
+
+/* writeups case IDs */
+#writeups .grid{counter-reset:wrt}
+#writeups .card{counter-increment:wrt}
+#writeups .card::before{content:"WRT-" counter(wrt,decimal-leading-zero);display:block;font-family:var(--mono);
+  font-size:.68rem;letter-spacing:.14em;color:var(--accent);margin-bottom:10px;opacity:.85}

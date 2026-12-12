@@ -56,8 +56,10 @@ document.querySelectorAll('.card').forEach(card => {
 /* phase rail + scroll progress + section spy */
 const PHASES = {
   home: 'Scope', about: 'Recon', education: 'Background', skills: 'Enumeration',
-  experience: 'Field work', projects: 'Findings', labs: 'Evidence', certs: 'Validation', contact: 'Report'
+  experience: 'Field work', projects: 'Findings', labs: 'Evidence', writeups: 'Analysis', certs: 'Validation', contact: 'Report'
 };
+
+  
 const secs = [...document.querySelectorAll('main > section[id]')].filter(s => PHASES[s.id]);
 
 const rail = document.createElement('nav');
