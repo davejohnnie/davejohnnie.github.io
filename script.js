@@ -162,3 +162,18 @@ secs.forEach(s => spy.observe(s));
     if (!document.hidden) loop();
   });
 })();
+
+/* skills accordion: one category open at a time */
+(function () {
+  const cats = [...document.querySelectorAll('.skill-cat')];
+  if (!cats.length) return;
+  const panelOf = b => document.getElementById(b.getAttribute('aria-controls'));
+  cats.forEach(b => {
+    b.querySelector('.sk-count').textContent = panelOf(b).querySelectorAll('li').length + ' skills';
+    b.addEventListener('click', () => {
+      const wasOpen = b.getAttribute('aria-expanded') === 'true';
+      cats.forEach(o => { o.setAttribute('aria-expanded', 'false'); panelOf(o).hidden = true; });
+      if (!wasOpen) { b.setAttribute('aria-expanded', 'true'); panelOf(b).hidden = false; }
+    });
+  });
+})();

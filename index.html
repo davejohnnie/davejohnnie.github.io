@@ -9,13 +9,19 @@
       content="Computer Science graduate focused on network security, offensive security and vulnerability assessment."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="David Musumba | Cybersecurity Portfolio" />
+    <meta
+      property="og:title"
+      content="David Musumba | Cybersecurity Portfolio"
+    />
     <meta
       property="og:description"
       content="Network security, offensive security and vulnerability assessment. Projects, labs and writeups."
     />
     <meta property="og:url" content="https://davejohnnie.github.io/" />
-    <meta property="og:image" content="https://davejohnnie.github.io/images/prfp.jpeg" />
+    <meta
+      property="og:image"
+      content="https://davejohnnie.github.io/images/prfp.jpeg"
+    />
     <link
       rel="icon"
       href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='44' font-size='36' font-family='monospace' font-weight='700' text-anchor='middle' fill='%2322d3a6'%3ED%3C/text%3E%3C/svg%3E"
@@ -49,14 +55,19 @@
           </p>
           <p class="tag">Hello, I'm</p>
           <h1>DAVID MUSUMBA</h1>
-          <h2>Cybersecurity | Network Security Engineer | Offensive Security &amp; VAPT</h2>
+          <h2>
+            Cybersecurity | Network Security Engineer | Offensive Security &amp;
+            VAPT
+          </h2>
           <p>
             Network security with a strong interest in offensive security,
             penetration testing and vulnerability assessment.
           </p>
           <div class="links">
             <a class="btn" href="#projects">View Projects</a>
-            <a class="btn ghost" href="david_musumba_resume.pdf" download>Download CV</a>
+            <a class="btn ghost" href="david_musumba_resume.pdf" download
+              >Download CV</a
+            >
             <a
               class="btn ghost"
               href="https://github.com/davejohnnie"
@@ -96,8 +107,7 @@
           reconnaissance, phishing simulations and security monitoring.
         </p>
         <p>
-          I bring a practical foundation in networking, Linux and software
-          development, and I am keen to apply it in a security team.
+          I bring a practical foundation in networking, Linux and VAPT skills, and I am keen to apply it in a security team.
         </p>
       </section>
 
@@ -120,63 +130,153 @@
         </div>
       </section>
 
+      
       <section id="skills" class="reveal">
         <h3>Skills</h3>
+        <p>Select a category to see what's inside.</p>
 
-        <h4 class="skills-sub">Networking</h4>
-        <ul class="chips">
-          <li>TCP/IP</li>
-          <li>IP addressing</li>
-          <li>Subnetting</li>
-          <li>VLANs</li>
-          <li>Routing</li>
-          <li>OSPF</li>
-          <li>DHCP</li>
-          <li>NAT</li>
-          <li>Network troubleshooting</li>
-        </ul>
+        <div class="skill-cats">
+          <button
+            class="skill-cat core"
+            id="skb-net"
+            aria-expanded="true"
+            aria-controls="sk-net"
+          >
+            <span class="sk-code">NET</span
+            ><span class="sk-title">Networking</span
+            ><span class="sk-count"></span>
+          </button>
+          <button
+            class="skill-cat core"
+            id="skb-sec"
+            aria-expanded="false"
+            aria-controls="sk-sec"
+          >
+            <span class="sk-code">SEC</span
+            ><span class="sk-title">Cybersecurity</span
+            ><span class="sk-count"></span>
+          </button>
+          <button
+            class="skill-cat"
+            id="skb-sys"
+            aria-expanded="false"
+            aria-controls="sk-sys"
+          >
+            <span class="sk-code">SYS</span><span class="sk-title">Systems</span
+            ><span class="sk-count"></span>
+          </button>
+          <button
+            class="skill-cat core"
+            id="skb-tls"
+            aria-expanded="false"
+            aria-controls="sk-tls"
+          >
+            <span class="sk-code">TLS</span
+            ><span class="sk-title">Security &amp; IT Tools</span
+            ><span class="sk-count"></span>
+          </button>
+          <button
+            class="skill-cat"
+            id="skb-dev"
+            aria-expanded="false"
+            aria-controls="sk-dev"
+          >
+            <span class="sk-code">DEV</span
+            ><span class="sk-title">Development &amp; Infrastructure</span
+            ><span class="sk-count"></span>
+          </button>
+        </div>
 
-        <h4 class="skills-sub">Cybersecurity</h4>
-        <ul class="chips">
-          <li>Security monitoring</li>
-          <li>Vulnerability assessment</li>
-          <li>Network reconnaissance</li>
-          <li>Penetration testing</li>
-          <li>Phishing awareness</li>
-          <li>OSINT</li>
-        </ul>
+        <div class="skill-panels">
+          <div
+            class="skill-panel"
+            id="sk-net"
+            role="region"
+            aria-labelledby="skb-net"
+          >
+            <ul class="chips">
+              <li>TCP/IP</li>
+              <li>IP addressing</li>
+              <li>Subnetting</li>
+              <li>VLANs</li>
+              <li>Routing</li>
+              <li>OSPF</li>
+              <li>DHCP</li>
+              <li>NAT</li>
+              <li>Network troubleshooting</li>
+            </ul>
+          </div>
 
-        <h4 class="skills-sub">Systems</h4>
-        <ul class="chips">
-          <li>Linux</li>
-          <li>Windows</li>
-          <li>Basic AD &amp; IAM</li>
-          <li>Virtual machines</li>
-          <li>Grafana monitoring</li>
-          <li>Command-line tools</li>
-        </ul>
+          <div
+            class="skill-panel"
+            id="sk-sec"
+            role="region"
+            aria-labelledby="skb-sec"
+            hidden
+          >
+            <ul class="chips">
+              <li>Security monitoring</li>
+              <li>Vulnerability assessment</li>
+              <li>Network reconnaissance</li>
+              <li>Penetration testing</li>
+              <li>Phishing awareness</li>
+              <li>OSINT</li>
+            </ul>
+          </div>
 
-        <h4 class="skills-sub">Security &amp; IT Tools</h4>
-        <ul class="chips">
-          <li>Nmap</li>
-          <li>Greenbone (OpenVAS)</li>
-          <li>Nessus</li>
-          <li>Burp Suite</li>
-          <li>GoPhish</li>
-          <li>AbuseIPDB</li>
-          <li>Metasploit</li>
-        </ul>
+          <div
+            class="skill-panel"
+            id="sk-sys"
+            role="region"
+            aria-labelledby="skb-sys"
+            hidden
+          >
+            <ul class="chips">
+              <li>Linux</li>
+              <li>Windows</li>
+              <li>Basic AD &amp; IAM</li>
+              <li>Virtual machines</li>
+              <li>Grafana monitoring</li>
+              <li>Command-line tools</li>
+            </ul>
+          </div>
 
-        <h4 class="skills-sub">Development &amp; Infrastructure</h4>
-        <ul class="chips">
-          <li>React</li>
-          <li>Laravel</li>
-          <li>Git &amp; GitHub</li>
-          <li>Docker</li>
-          <li>Kubernetes</li>
-          <li>CI/CD</li>
-          <li>AWS</li>
-        </ul>
+          <div
+            class="skill-panel"
+            id="sk-tls"
+            role="region"
+            aria-labelledby="skb-tls"
+            hidden
+          >
+            <ul class="chips">
+              <li>Nmap</li>
+              <li>Greenbone (OpenVAS)</li>
+              <li>Nessus</li>
+              <li>Burp Suite</li>
+              <li>GoPhish</li>
+              <li>AbuseIPDB</li>
+              <li>Metasploit</li>
+            </ul>
+          </div>
+
+          <div
+            class="skill-panel"
+            id="sk-dev"
+            role="region"
+            aria-labelledby="skb-dev"
+            hidden
+          >
+            <ul class="chips">
+              <li>React</li>
+              <li>Laravel</li>
+              <li>Git &amp; GitHub</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>CI/CD</li>
+              <li>AWS</li>
+            </ul>
+          </div>
+        </div>
       </section>
 
       <section id="experience" class="reveal">
@@ -229,8 +329,8 @@
             <h4>SmartVisitor</h4>
             <ul class="lab-points">
               <li>
-                <b>Problem:</b> Residential estates need a controlled,
-                trackable way to manage visitor access.
+                <b>Problem:</b> Residential estates need a controlled, trackable
+                way to manage visitor access.
               </li>
               <li>
                 <b>What I did:</b> Built a web-based system with role-based
@@ -239,8 +339,8 @@
               </li>
               <li><b>Tools:</b> Laravel · React · Inertia.js · MySQL</li>
               <li>
-                <b>Outcome:</b> Delivered as my final-year project, with
-                visitor tracking from invitation to check-out.
+                <b>Outcome:</b> Delivered as my final-year project, with visitor
+                tracking from invitation to check-out.
               </li>
             </ul>
             <a
@@ -252,7 +352,10 @@
           </article>
 
           <article class="card">
-            <img src="images/claims.png" alt="CI/CD pipeline deployment screenshot" />
+            <img
+              src="images/claims.png"
+              alt="CI/CD pipeline deployment screenshot"
+            />
             <h4>CI/CD Pipeline on AWS</h4>
             <ul class="lab-points">
               <li>
@@ -264,7 +367,9 @@
                 images, pushes them to Amazon ECR and deploys them to Amazon
                 EKS.
               </li>
-              <li><b>Tools:</b> Docker · AWS ECR · AWS EKS · Kubernetes · CI/CD</li>
+              <li>
+                <b>Tools:</b> Docker · AWS ECR · AWS EKS · Kubernetes · CI/CD
+              </li>
               <li>
                 <b>Outcome:</b> Hands-on experience taking an application from
                 code to a running deployment on AWS. The focus was the DevOps
@@ -272,7 +377,7 @@
               </li>
             </ul>
             <a
-              href="https://github.com/davejohnnie/[repo-name]"
+              href="https://github.com/davejohnnie/david-musumba-capstone"
               target="_blank"
               rel="noopener"
               >View →</a
@@ -477,12 +582,14 @@
           <!-- add when you have the URL: · <a href="[HTB profile URL]" target="_blank" rel="noopener">Hack The Box</a> -->
         </p>
         <p>
-          <a class="btn" href="david_musumba_resume.pdf" download>Download CV (PDF)</a>
+          <a class="btn" href="david_musumba_resume.pdf" download
+            >Download CV (PDF)</a
+          >
         </p>
       </section>
     </main>
 
-    <footer>© <span id="year"></span> @davejohnnie</footer>
+    <footer>© <span id="year"></span> @davemusumba</footer>
     <script src="script.js"></script>
   </body>
 </html>
